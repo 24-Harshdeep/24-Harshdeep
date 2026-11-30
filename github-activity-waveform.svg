@@ -120,7 +120,7 @@
       <g class="interactive-btn">
         <rect x="282" y="0" width="86" height="36" rx="6" fill="#0c1322" stroke="#1e293b" stroke-width="1"/>
         <text x="325" y="15" font-size="9" font-weight="700" fill="#64748b" text-anchor="middle" letter-spacing="0.5">REPOS</text>
-        <text x="325" y="30" font-size="13" font-weight="800" fill="#10b981" text-anchor="middle">48</text>
+        <text x="325" y="30" font-size="13" font-weight="800" fill="#10b981" text-anchor="middle">50</text>
       </g>
 
       <g>
